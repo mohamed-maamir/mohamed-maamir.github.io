@@ -4,17 +4,46 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mohamed Maamir — IT Management, Marketing &amp; Operations</title>
-  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=n23_DgeXoJS1Tmc5qJud528euj8QIRG3iNlLhRQ13wv0JR1r_QBVLd9KDP3tUPyp8LBFF7oXB7YNyxow09B8wJHacDF3Wr77e6s8hh2JUSuIxYwTSN566uD5UNeKVwTwdRiayygG6rmoawtc5sHi2hPUthJbhZ26nOwnT1R2BvPspxOH8RRAnAssLKecr0kBBTBK_O2yZGQbx0oM4DPwqtUFfa2cvEWCJ4rjSiKqOr_cMishmKA4eOxuZNFxHvKh2DjAqiOrkW7gy-hbRI5pQBdCb__lnV6JrEZyilGKa2j-A0Fs9VgqSw2PFE_BI_sTFUIhjkddNq03Bn4HL0M0ng" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMU5ESTFaV1EwTkRaak16QTFOak16TURBd05qWXpaV1kzWVdNM05XRmlZekF6Wm1JeVpXSmhabVF6WXpRM1l6Y1NDeElIRU5pUjVaV2VIUmdCJmZpbGVuYW1lPW1vaGFtZWRfbWFhbWlyX2N2X3Y1Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=mY7zb1c_uDcelMwO_BQBQesMAarici10ISx73phA9DzOtOE5WI1dhpt_6lxYV3uLYPEGt0nWVw9w9H5arS6205nkV3XZj0vS4KFDQOT6hB_U9w3yJD1l51_hGFl6f93DdqdpCTtCjE-HW0SMqtSqp_NDbjZOsdKOLQEbI6Rp2iLEkj6tn_H3yNpmJitzFvnmPfXfStteFkLGQ5fZJX7oHu14904sp688IaMVx35DCx_eMtcLGWy-V1qVpkO7-fxqBng3UtIw8rO2WWSI3EexSSoIEOWT5vs5HdXCKJmd7JW7wdT46TrZB8I7rot93I8Iex5buVO0UXlaZ6n16X9pJw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBM1lqUmlOV015TWpCbU1tTmtaVGszTURBd05qWXpaakF3T1RCa016STJNREEwWVRRMU5UUXlOVGt3T1daa1pEZ1NDeElIRU5pUjVaV2VIUmdCJmZpbGVuYW1lPW1vaGFtZWRfbWFhbWlyX2N2X3Y2Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
     :root {
       --bg: #fcfbf9;
       --surface: #f4f1ec;
       --ink: #1a1917;
       --muted: #5c5852;
       --accent: #7a5f3e;
+      --accent-hover: #fcfbf9;
       --line: #e2ddd4;
+      --nav-bg: rgba(252, 251, 249, 0.92);
       --max-w: 1120px;
       --font-serif: "Didot", "Bodoni MT", "Georgia", "Times New Roman", serif;
       --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color-scheme: light;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #11100e;
+      --surface: #1b1916;
+      --ink: #f3efe8;
+      --muted: #b5aea3;
+      --accent: #c5a173;
+      --accent-hover: #11100e;
+      --line: #2d2924;
+      --nav-bg: rgba(17, 16, 14, 0.92);
+      color-scheme: dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) {
+        --bg: #11100e;
+        --surface: #1b1916;
+        --ink: #f3efe8;
+        --muted: #b5aea3;
+        --accent: #c5a173;
+        --accent-hover: #11100e;
+        --line: #2d2924;
+        --nav-bg: rgba(17, 16, 14, 0.92);
+        color-scheme: dark;
+      }
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -35,9 +64,31 @@
       position: sticky;
       top: 0;
       z-index: 10;
-      background: rgba(252, 251, 249, 0.92);
+      background: var(--nav-bg);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .theme-toggle {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 7px 12px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, color 0.2s;
+    }
+    .theme-toggle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
     }
     .nav-inner {
       display: flex;
@@ -110,7 +161,7 @@
     }
     .hero-meta a.btn-cv:hover {
       background: var(--accent);
-      color: #fcfbf9;
+      color: var(--accent-hover);
     }
     .hero-meta a.btn-cv.secondary {
       border-color: var(--line);
@@ -273,11 +324,12 @@
       .hero-grid, .section-head { grid-template-columns: 1fr; gap: 32px; }
       .grid-3, .grid-2 { grid-template-columns: 1fr; }
       .nav-links { display: none; }
+      .nav-right { gap: 12px; }
       .hero { padding: 64px 0 56px; }
       section { padding: 60px 0; }
     }
     @media print {
-      header.nav { display: none; }
+      header.nav, .theme-toggle { display: none; }
       body { background: #fff; }
       section, .hero { padding: 28px 0; }
       .print-cv-url { display: block; }
@@ -288,13 +340,16 @@
   <header class="nav">
     <div class="container nav-inner">
       <a class="brand" href="https://mohamed-maamir.github.io/">Mohamed Maamir</a>
-      <nav class="nav-links">
-        <a href="#experience">Experience</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#education">Education</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="#experience">Experience</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#education">Education</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" id="themeToggle" aria-label="Toggle dark mode">Dark</button>
+      </div>
     </div>
   </header>
 
@@ -553,5 +608,49 @@
       <div class="print-cv-url">Web CV: https://mohamed-maamir.github.io/</div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var storageKey = "cv-theme";
+
+      function systemPrefersDark() {
+        return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      }
+
+      function isDarkActive() {
+        var saved = localStorage.getItem(storageKey);
+        if (saved === "dark") return true;
+        if (saved === "light") return false;
+        return systemPrefersDark();
+      }
+
+      function applyTheme(mode) {
+        if (mode === "dark" || mode === "light") {
+          root.setAttribute("data-theme", mode);
+          localStorage.setItem(storageKey, mode);
+        } else {
+          root.removeAttribute("data-theme");
+        }
+        if (btn) {
+          var dark = isDarkActive();
+          btn.textContent = dark ? "Light" : "Dark";
+          btn.setAttribute("aria-pressed", String(dark));
+        }
+      }
+
+      var initial = localStorage.getItem(storageKey);
+      if (initial === "dark" || initial === "light") {
+        root.setAttribute("data-theme", initial);
+      }
+      applyTheme(initial);
+
+      if (btn) {
+        btn.addEventListener("click", function () {
+          applyTheme(isDarkActive() ? "light" : "dark");
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
