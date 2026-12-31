@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mohamed Maamir — IT Management, Marketing &amp; Operations</title>
-  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=kYX6ceUIpL0cPBMlO6FOxJTxDYCwLHdumn8APfRd4zgZaOITGxrFNR92nm7-ablt8-MmyW7rPqUgBS3nPNNgpoTtVe3UNX7v2qFv9sSLiOEvtDFqV60onyWsSQzQiukx-TQXmHO0f8jb-3uIe5vWZeBEdThVCHTgXwrBBxeYSCRtkuRxftrP_imla2fa2x4pqAVStAfVuWWPvblHQqmgX7Wr4Blwj2bLXEBJD_JPHSzgAumtHx9nTppYjR9XSV1OsG2D6-q1vEPmPFMb-oVjH1Ep1ZL8g-hBVFDwooxSBeT7d8ue9oWGIfeUqVjYkgiagYLLZidH1gMkGokzy5cCCw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBM05tWTJORGxrWkdFNU4yRmxZamsxTURBd05qWXpaV1l4TlRsaE9ERmxNVEF6Wm1Jd01URTJObUl5TnpZeU1EY1NDeElIRU5pUjVaV2VIUmdCJmZpbGVuYW1lPW1vaGFtZWRfbWFhbWlyX2N2X3Y0Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=n23_DgeXoJS1Tmc5qJud528euj8QIRG3iNlLhRQ13wv0JR1r_QBVLd9KDP3tUPyp8LBFF7oXB7YNyxow09B8wJHacDF3Wr77e6s8hh2JUSuIxYwTSN566uD5UNeKVwTwdRiayygG6rmoawtc5sHi2hPUthJbhZ26nOwnT1R2BvPspxOH8RRAnAssLKecr0kBBTBK_O2yZGQbx0oM4DPwqtUFfa2cvEWCJ4rjSiKqOr_cMishmKA4eOxuZNFxHvKh2DjAqiOrkW7gy-hbRI5pQBdCb__lnV6JrEZyilGKa2j-A0Fs9VgqSw2PFE_BI_sTFUIhjkddNq03Bn4HL0M0ng" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMU5ESTFaV1EwTkRaak16QTFOak16TURBd05qWXpaV1kzWVdNM05XRmlZekF6Wm1JeVpXSmhabVF6WXpRM1l6Y1NDeElIRU5pUjVaV2VIUmdCJmZpbGVuYW1lPW1vaGFtZWRfbWFhbWlyX2N2X3Y1Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
     :root {
       --bg: #fcfbf9;
       --surface: #f4f1ec;
@@ -97,6 +97,31 @@
       transition: border-color 0.2s;
     }
     .hero-meta a:hover { border-color: var(--accent); }
+    .hero-meta a.btn-cv {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, color 0.2s;
+    }
+    .hero-meta a.btn-cv:hover {
+      background: var(--accent);
+      color: #fcfbf9;
+    }
+    .hero-meta a.btn-cv.secondary {
+      border-color: var(--line);
+      background: transparent;
+      color: var(--muted);
+    }
+    .hero-meta a.btn-cv.secondary:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+      background: var(--surface);
+    }
     .photo-frame {
       background: var(--surface);
       padding: 16px;
@@ -287,6 +312,8 @@
             <a href="tel:+971566554377">+971 566 554 377</a>
             <a href="https://linkedin.com/in/mohamed-maamir" target="_blank" rel="noopener">LinkedIn</a>
             <span>UAE Driver’s License 3(B)</span>
+            <a class="btn-cv" href="Mohamed_Maamir_ATS_CV.pdf" download>Download ATS CV (PDF)</a>
+            <a class="btn-cv secondary" href="Mohamed%20Maamir%20-%20ATS%20%26%20Autofill%20CV.pdf" download>Autofill CV (PDF)</a>
           </div>
         </div>
         <div class="photo-frame">
