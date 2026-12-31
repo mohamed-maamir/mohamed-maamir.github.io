@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Maamir — IT Management, Marketing &amp; Operations</title>
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=-6GquGOSZC5pYGOqis12VjR3bsJW3ZrH4ENIMJTA16O3MA-F9XycMMp53N5tljTUKcpdqHpkCB2GnHV15Ft6eQlaXxcnCgaVErC6orKXzPXNKAxq-sXAX4BJwW5obN92Qyi2tFH4S-tWdGutFCkjbArIUIRPt5Ysyf2xPbV2mgzh9AMX1ZwIS6KH2pGIpI9EoVcIUdQQisEDapFxrPn2lgfWSzsz8B8MwiXkRBfxini3eb1umzix3OA9qaAlQ8ykRp1VC0Vs4AraK_4KSE_Yc_8WtDbiG5lrleXUifGwm-DyMHW0UqhZvQ4VzI_vnFoMFtMEVTFXsDABxOpZS73tdA" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCak16UmxOR1UwTkdZek1HTXhNV0ZqTURBd05qWXpaV1E1WTJFd05HSTRaVEEwWVRRMU5UQTRZell5T0RZNU9Ua1NDeElIRU5pUjVaV2VIUmdCJmZpbGVuYW1lPW1vaGFtZWRfbWFhbWlyX2N2Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+    :root {
+      --bg: #fcfbf9;
+      --surface: #f4f1ec;
+      --ink: #1a1917;
+      --muted: #5c5852;
+      --accent: #7a5f3e;
+      --line: #e2ddd4;
+      --max-w: 1120px;
+      --font-serif: "Didot", "Bodoni MT", "Georgia", "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 32px; }
+
+    /* Navigation */
+    header.nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(252, 251, 249, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .brand { font-weight: 600; letter-spacing: 0.16em; }
+    .nav-links { display: flex; gap: 28px; color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero {
+      padding: 100px 0 88px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(44px, 6vw, 72px);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+    .hero-summary {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 36px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 28px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .hero-meta a {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+      transition: border-color 0.2s;
+    }
+    .hero-meta a:hover { border-color: var(--accent); }
+    .photo-frame {
+      background: var(--surface);
+      padding: 16px;
+      border: 1px solid var(--line);
+      text-align: center;
+    }
+    .photo-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      filter: contrast(1.03);
+    }
+    .photo-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px dashed var(--line);
+    }
+
+    /* Sections */
+    section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .section-label {
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      padding-top: 8px;
+    }
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.2vw, 38px);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 40px;
+    }
+
+    /* Experience Timeline */
+    .role {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+    }
+    .role:first-of-type { border-top: none; padding-top: 0; }
+    .role-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin-bottom: 6px;
+    }
+    .role-title {
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .role-date {
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .role-org {
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .role ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .role li { margin-bottom: 6px; }
+
+    /* Grid Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      padding: 28px;
+      border: 1px solid var(--line);
+    }
+    .card h3 {
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .card p, .card li {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .card ul { padding-left: 18px; }
+    .card li { margin-bottom: 6px; }
+
+    /* Footer */
+    footer {
+      padding: 56px 0 72px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.06em;
+    }
+    footer .cta {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+    footer a {
+      color: var(--ink);
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid, .section-head { grid-template-columns: 1fr; gap: 32px; }
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 64px 0 56px; }
+      section { padding: 60px 0; }
+    }
+    @media print {
+      header.nav { display: none; }
+      body { background: #fff; }
+      section, .hero { padding: 28px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">Mohamed Maamir</div>
+      <nav class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Dubai, United Arab Emirates</div>
+          <h1>Mohamed Maamir</h1>
+          <p class="hero-summary">
+            Information Technology Manager &amp; Marketing Manager with a Master’s in Computer Science (Administration &amp; Security of Computer Networks). Bridging IT leadership, IoT &amp; network architecture, cybersecurity, agile project delivery, and business growth across the UAE and Algeria.
+          </p>
+          <div class="hero-meta">
+            <a href="mailto:m.maamir@outlook.com">m.maamir@outlook.com</a>
+            <a href="tel:+971566554377">+971 566 554 377</a>
+            <a href="https://linkedin.com/in/mohamed-maamir" target="_blank" rel="noopener">LinkedIn</a>
+            <span>UAE Driver’s License 3(B)</span>
+          </div>
+        </div>
+        <div class="photo-frame">
+          <!-- Replace src with your hosted portrait URL or local image path (e.g. photo.jpg) -->
+          <img src="photo.jpg" alt="Mohamed Maamir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="photo-placeholder" style="display:none;">Portrait (photo.jpg)</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container section-head">
+        <div class="section-label">Career</div>
+        <div>
+          <h2>Selected Experience</h2>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Marketing Manager</div>
+              <div class="role-date">03/2025 – Present</div>
+            </div>
+            <div class="role-org">Wadi Falk (WAFALK MedTech) · Dubai, UAE</div>
+            <ul>
+              <li>Direct daily operations for medical and laboratory equipment repair and servicing, maintaining quality compliance and reliability.</li>
+              <li>Design and execute marketing strategies and digital campaigns to grow the client base and strengthen market visibility.</li>
+              <li>Coordinate communication between clients, technical teams, and suppliers to optimize after-sales support and turnaround times.</li>
+              <li>Prepare performance metrics and reports supporting data-driven marketing and operational decisions.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Founding Partner &amp; Manager</div>
+              <div class="role-date">11/2024 – 02/2025</div>
+            </div>
+            <div class="role-org">Elevate Edge Management Consultancies LLC · Dubai, UAE</div>
+            <ul>
+              <li>Led daily operations, business strategy, staff supervision, and client relationships during early-stage launch.</li>
+              <li>Oversaw financial planning, budgeting, digital branding, website/email setup, and UAE regulatory compliance and licensing.</li>
+              <li>Negotiated partnerships and defined service offerings aligned with client needs.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Information Technology Manager</div>
+              <div class="role-date">06/2022 – 10/2024</div>
+            </div>
+            <div class="role-org">The Fifth Element Consultancy (AEBISS IoT Subsidiary) · Dubai, UAE</div>
+            <ul>
+              <li>Led development of next-generation IoT devices, managing coding, website development, and motherboard production teams.</li>
+              <li>Optimized IoT devices, customer networks, and web/app functionality through structured testing and troubleshooting.</li>
+              <li>Managed spare parts imports, Annual Maintenance Contracts (AMC), and technical client support.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Family Van Airport Driver &amp; COVID-19 Ambulance Support</div>
+              <div class="role-date">02/2019 – 05/2022</div>
+            </div>
+            <div class="role-org">Dubai Taxi Corporation / Dubai Health Authority · Dubai, UAE</div>
+            <ul>
+              <li>Delivered safe, reliable passenger transport across Dubai and served on the DHA Ambulance Drivers Corps (05/2020 – 09/2020) during the COVID-19 response.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Project Manager</div>
+              <div class="role-date">05/2018 – 10/2018</div>
+            </div>
+            <div class="role-org">Consultancy Office · Dubai, UAE</div>
+            <ul>
+              <li>Planned and executed international trade project deliverables, presented at GULFOOD Manufacturing Exhibition, and coordinated partner outreach and sample imports from Uzbekistan.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Private Consultant &amp; Head Receptionist</div>
+              <div class="role-date">01/2007 – 10/2017</div>
+            </div>
+            <div class="role-org">Al Fath &amp; Le Sarrasin Hotel · Bejaia, Algeria</div>
+            <ul>
+              <li>Administered networks, configured software, replaced faulty hardware, and recovered data from damaged drives (Al Fath, 2007–2017).</li>
+              <li>Trained front-desk staff, built weekly schedules, supported hiring, and delivered financial department reports (Le Sarrasin Hotel, 2014–2016).</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <div class="role-title">Alarm &amp; Sound Systems Technician</div>
+              <div class="role-date">02/2003 – 03/2006</div>
+            </div>
+            <div class="role-org">H.Aouadi Systems · Algiers, Algeria</div>
+            <ul>
+              <li>Designed and installed home and automotive alarm and audio systems.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities">
+      <div class="container section-head">
+        <div class="section-label">Expertise</div>
+        <div>
+          <h2>Core Capabilities</h2>
+          <div class="grid-3">
+            <div class="card">
+              <h3>IT &amp; Security</h3>
+              <ul>
+                <li>System &amp; Network Administration</li>
+                <li>Network Security &amp; Cybersecurity</li>
+                <li>Threat &amp; Vulnerability Management</li>
+                <li>Windows, Linux (Ubuntu, Kali), macOS</li>
+                <li>Hardware &amp; Data Governance</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Leadership &amp; Delivery</h3>
+              <ul>
+                <li>Agile Project Management &amp; Scrum</li>
+                <li>Jira, Trello &amp; Microsoft 365</li>
+                <li>Budgeting, Risk &amp; Stakeholder Mgmt</li>
+                <li>Marketing Strategy &amp; SEO</li>
+                <li>Operations &amp; AMC Management</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>AI, Tools &amp; Languages</h3>
+              <ul>
+                <li>Generative AI, Chatbots &amp; Prompting</li>
+                <li>Photoshop, CorelDraw, Blender, AutoCAD</li>
+                <li>Arabic (Native)</li>
+                <li>French (Native)</li>
+                <li>English (Fluent)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container section-head">
+        <div class="section-label">Academic</div>
+        <div>
+          <h2>Education</h2>
+          <div class="grid-3">
+            <div class="card">
+              <h3>2014 · M.S.</h3>
+              <p><strong>Université Abderrahmane Mira</strong> (Bejaia, DZ)<br />Computer Science — Administration &amp; Security of Computer Networks</p>
+            </div>
+            <div class="card">
+              <h3>2012 · B.S.</h3>
+              <p><strong>Université Abderrahmane Mira</strong> (Bejaia, DZ)<br />Computer Science — Parallel &amp; Distributed Systems</p>
+            </div>
+            <div class="card">
+              <h3>2003 · BASc (DEUA)</h3>
+              <p><strong>University of Algiers</strong> (Algiers, DZ)<br />International Business</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="container section-head">
+        <div class="section-label">Credentials</div>
+        <div>
+          <h2>Selected Certifications</h2>
+          <div class="grid-2">
+            <div class="card">
+              <h3>Project Management &amp; Agile</h3>
+              <ul>
+                <li>PMI-ACP® Exam Prep &amp; Agile Foundations (PMI)</li>
+                <li>AI for Project Managers &amp; Managing Stakeholders (PMI)</li>
+                <li>Career Essentials in Project Management (Microsoft &amp; LinkedIn)</li>
+                <li>Scrum: The Basics &amp; Advanced (PMI / LinkedIn)</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>AI, Cybersecurity &amp; Digital</h3>
+              <ul>
+                <li>Career Essentials in Generative AI (Microsoft &amp; LinkedIn)</li>
+                <li>ChatGPT Prompt Engineering for Developers (DeepLearning.AI)</li>
+                <li>Career Essentials in Cybersecurity &amp; SysAdmin (Microsoft &amp; LinkedIn)</li>
+                <li>SEO Foundations &amp; Marketing Tools: SEO (LinkedIn)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="cta">Let’s connect.</div>
+      <p>
+        Dubai, United Arab Emirates · <a href="mailto:m.maamir@outlook.com">m.maamir@outlook.com</a> · <a href="tel:+971566554377">+971 566 554 377</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
